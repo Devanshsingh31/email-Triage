@@ -1,0 +1,13 @@
+name: email-triage-env
+description: Real-world email management simulation
+
+tasks:
+  - name: easy_classification
+  - name: medium_prioritization
+  - name: hard_reply
+
+observation_space:
+  type: text
+
+action_space:
+  type: text
